@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Rectangle?>
+
+
+<AnchorPane prefHeight="501.0" prefWidth="562.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controller.WelcomePage">
+   <children>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#eaeaea" height="501.0" stroke="TRANSPARENT" strokeType="INSIDE" width="562.0" />
+      <ImageView fitHeight="230.0" fitWidth="330.0" layoutX="161.0" layoutY="120.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../img/WhatsApp_Image_2025-06-14_at_22.56.38_28fdecf6-removebg-preview.png" />
+         </image>
+      </ImageView>
+   </children>
+</AnchorPane>

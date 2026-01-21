@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import com.jfoenix.controls.JFXTextField?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="501.0" prefWidth="562.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controller.searchproduct">
+   <children>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#e8c79e" height="45.0" stroke="TRANSPARENT" strokeType="INSIDE" width="562.0" />
+      <Label layoutX="174.0" layoutY="5.0" prefHeight="34.0" prefWidth="228.0" text="Search Product">
+         <font>
+            <Font name="Constantia Bold Italic" size="27.0" />
+         </font>
+      </Label>
+      <JFXTextField fx:id="txt_id" layoutX="38.0" layoutY="95.0" promptText="ID" />
+      <JFXTextField fx:id="txt_name" layoutX="220.0" layoutY="95.0" promptText="Name" />
+      <JFXTextField fx:id="txt_qty" layoutX="402.0" layoutY="95.0" promptText="Qty" />
+      <JFXTextField fx:id="txt_shopname" layoutX="38.0" layoutY="139.0" promptText="Shop Name" />
+      <JFXTextField fx:id="txt_date" layoutX="221.0" layoutY="139.0" promptText="Date" />
+      <TableView fx:id="tblCollection" layoutX="38.0" layoutY="194.0" prefHeight="246.0" prefWidth="505.0">
+        <columns>
+          <TableColumn fx:id="cal_id" prefWidth="64.0" text="ID" />
+          <TableColumn fx:id="cal_name" prefWidth="114.39997100830078" text="Name" />
+            <TableColumn fx:id="cal_qty" prefWidth="76.800048828125" text="Qty" />
+            <TableColumn fx:id="cal_shop_name" prefWidth="109.60003662109375" text="Shop Name" />
+            <TableColumn fx:id="cal_date" prefWidth="139.99996948242188" text="Date" />
+        </columns>
+      </TableView>
+      <JFXButton layoutX="209.0" layoutY="452.0" onAction="#btnloaddata" prefHeight="26.0" prefWidth="143.0" style="-fx-background-color: green;" text="Load Data" textFill="WHITE">
+         <font>
+            <Font name="Constantia Bold Italic" size="12.0" />
+         </font>
+      </JFXButton>
+   </children>
+</AnchorPane>

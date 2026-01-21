@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="501.0" prefWidth="562.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controller.loadingtable">
+   <children>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#e8c79e" height="45.0" stroke="TRANSPARENT" strokeType="INSIDE" width="562.0" />
+      <Label layoutX="144.0" layoutY="3.0" prefHeight="39.0" prefWidth="298.0" text="Loading Table Product">
+         <font>
+            <Font name="Constantia Bold Italic" size="27.0" />
+         </font>
+      </Label>
+      <TableView fx:id="tblColletion" layoutX="33.0" layoutY="64.0" prefHeight="377.0" prefWidth="506.0">
+        <columns>
+          <TableColumn fx:id="cal_id" prefWidth="64.79998779296875" text="ID" />
+          <TableColumn fx:id="cal_name" prefWidth="100.79999542236328" text="Name" />
+            <TableColumn fx:id="cal_qty" prefWidth="84.79998779296875" text="Qty" />
+            <TableColumn fx:id="cal_shop_name" prefWidth="124.0" text="Shop Name" />
+            <TableColumn fx:id="cal_date" prefWidth="131.99996948242188" text="Date" />
+        </columns>
+      </TableView>
+      <JFXButton layoutX="180.0" layoutY="452.0" onAction="#btnLoadData" prefHeight="26.0" prefWidth="170.0" style="-fx-background-color: green;" text="Show Data" textFill="WHITE">
+         <font>
+            <Font name="Consolas Bold Italic" size="16.0" />
+         </font>
+      </JFXButton>
+   </children>
+</AnchorPane>

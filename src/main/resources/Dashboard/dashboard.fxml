@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="497.0" prefWidth="713.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controller.dashboardcontroller">
+   <children>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#e8c79e" height="504.0" layoutX="-3.0" layoutY="-3.0" stroke="#28038700" strokeType="INSIDE" width="156.0" />
+      <ImageView fitHeight="173.0" fitWidth="198.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../img/WhatsApp_Image_2025-06-14_at_22.56.38_28fdecf6-removebg-preview.png" />
+         </image>
+      </ImageView>
+      <JFXButton layoutX="9.0" layoutY="198.0" onAction="#btnAddProduct" prefHeight="26.0" prefWidth="130.0" style="-fx-background-color: green;" text="Add Product" textFill="WHITE">
+         <font>
+            <Font name="System Bold Italic" size="12.0" />
+         </font>
+      </JFXButton>
+      <JFXButton layoutX="9.0" layoutY="270.0" onAction="#btnDeleteProduct" prefHeight="26.0" prefWidth="130.0" style="-fx-background-color: green;" text="Delete Product" textFill="WHITE">
+         <font>
+            <Font name="System Bold Italic" size="12.0" />
+         </font>
+      </JFXButton>
+      <JFXButton layoutX="10.0" layoutY="304.0" onAction="#btnSearchongProduct" prefHeight="26.0" prefWidth="130.0" style="-fx-background-color: green;" text="Search Product" textFill="WHITE">
+         <font>
+            <Font name="System Bold Italic" size="12.0" />
+         </font>
+      </JFXButton>
+      <JFXButton layoutX="10.0" layoutY="236.0" onAction="#btnloadibgproduct" prefHeight="26.0" prefWidth="130.0" style="-fx-background-color: green;" text="Loading Product " textFill="WHITE">
+         <font>
+            <Font name="System Bold Italic" size="12.0" />
+         </font>
+      </JFXButton>
+      <Label layoutX="10.0" layoutY="463.0" prefHeight="18.0" prefWidth="130.0" text="Development By Intex Digital">
+         <font>
+            <Font size="10.0" />
+         </font>
+      </Label>
+      <AnchorPane fx:id="ancher_Box" layoutX="153.0" prefHeight="501.0" prefWidth="562.0" />
+   </children>
+</AnchorPane>

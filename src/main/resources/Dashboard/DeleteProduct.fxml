@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import com.jfoenix.controls.JFXTextField?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="501.0" prefWidth="562.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controller.DeleteProduct">
+   <children>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#e8c79e" height="45.0" stroke="TRANSPARENT" strokeType="INSIDE" width="562.0" />
+      <Label layoutX="147.0" layoutY="6.0" prefHeight="34.0" prefWidth="297.0" text="Delete Product System">
+         <font>
+            <Font name="Constantia Bold Italic" size="27.0" />
+         </font>
+      </Label>
+      <Label layoutX="54.0" layoutY="111.0" prefHeight="18.0" prefWidth="126.0" text="Enter Product Id : -">
+         <font>
+            <Font name="Constantia Bold" size="12.0" />
+         </font>
+      </Label>
+      <JFXTextField fx:id="txt_id" layoutX="187.0" layoutY="99.0" />
+      <TableView fx:id="btnCollection" layoutX="47.0" layoutY="168.0" prefHeight="209.0" prefWidth="486.0">
+        <columns>
+          <TableColumn fx:id="cal_id" prefWidth="63.20001220703125" text="ID" />
+          <TableColumn fx:id="cal_name" prefWidth="95.19995880126953" text="Name" />
+            <TableColumn fx:id="cal_qty" prefWidth="88.0" text="Qty" />
+            <TableColumn fx:id="cal_shopname" prefWidth="117.60003662109375" text="Shop Name" />
+            <TableColumn fx:id="cal_date" prefWidth="122.39999389648438" text="Date" />
+        </columns>
+      </TableView>
+      <JFXButton layoutX="177.0" layoutY="414.0" onAction="#btndelete" prefHeight="26.0" prefWidth="225.0" style="-fx-background-color: red;" text="Delete" textFill="WHITE">
+         <font>
+            <Font name="Constantia Bold" size="15.0" />
+         </font>
+      </JFXButton>
+   </children>
+</AnchorPane>

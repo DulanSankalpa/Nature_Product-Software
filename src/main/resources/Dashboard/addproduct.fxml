@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import com.jfoenix.controls.JFXTextField?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="501.0" prefWidth="562.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controller.addProduct">
+   <children>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#e8c79e" height="45.0" stroke="TRANSPARENT" strokeType="INSIDE" width="562.0" />
+      <Label layoutX="161.0" layoutY="5.0" prefHeight="39.0" prefWidth="272.0" text="Add Nature Product" textFill="#0d0d0d">
+         <font>
+            <Font name="Constantia Bold Italic" size="27.0" />
+         </font>
+      </Label>
+      <ImageView fitHeight="155.0" fitWidth="174.0" layoutX="187.0" layoutY="45.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../img/WhatsApp_Image_2025-06-14_at_22.56.38_28fdecf6-removebg-preview.png" />
+         </image>
+      </ImageView>
+      <JFXButton layoutX="73.0" layoutY="388.0" onAction="#btnAddProduct" prefHeight="26.0" prefWidth="393.0" style="-fx-background-color: green;" text="Added Product For System" textFill="WHITE">
+         <font>
+            <Font name="Constantia Bold Italic" size="18.0" />
+         </font>
+      </JFXButton>
+      <JFXTextField fx:id="txt_name" layoutX="25.0" layoutY="200.0" promptText="Product Name" />
+      <JFXTextField fx:id="txt_qty" layoutX="214.0" layoutY="200.0" promptText="qty" />
+      <JFXTextField fx:id="txt_shop_name" layoutX="400.0" layoutY="200.0" promptText="Shop Name" />
+      <JFXTextField fx:id="txt_restock" layoutX="25.0" layoutY="251.0" promptText="Re Stick Date" />
+   </children>
+</AnchorPane>
